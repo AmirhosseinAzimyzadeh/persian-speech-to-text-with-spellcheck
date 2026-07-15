@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+input/*
+!input/.gitkeep
+out/*
+!out/.gitkeep
+out_corrected/*
+!out_corrected/.gitkeep
+.env
